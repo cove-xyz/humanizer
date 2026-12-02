@@ -1,0 +1,1 @@
+Here's the thing about Bitcoin: it's not just digital gold. It's a lifeboat. In a world of endless money printing, BTC serves as a crucial hedge against inflation. The question isn't if you should own it. It's how much. Let that sink in.

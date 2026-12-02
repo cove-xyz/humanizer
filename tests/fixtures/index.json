@@ -1,0 +1,57 @@
+{
+  "01-tweet-launch": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written launch tweet: emoji, X-not-Y, rule of three, CTA"
+  },
+  "02-tweet-btc": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written hot-take tweet: signposting, reversals, copula avoidance, 'let that sink in'"
+  },
+  "03-thread-stablecoins": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written thread: thread numbering, stacked fragments, question answered, CTA"
+  },
+  "04-linkedin-marathon": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written LinkedIn post: one-line drama, numbered emoji lessons, reversal, CTA"
+  },
+  "05-essay-stablecoins": {
+    "mode": "essay",
+    "brand": "capital-control",
+    "about": "AI-written essay under 800 words: label subheadings, em dashes, AI vocabulary, vague experts, challenges section, slogan and CTA ending"
+  },
+  "06-reference-wallet": {
+    "mode": "reference",
+    "brand": "capital-control",
+    "about": "AI-written how-to: title case, emoji, inline-header bullets, filler, chatbot sign-off"
+  },
+  "07-sean-habits": {
+    "mode": "essay",
+    "brand": "capital-control",
+    "about": "Draft in Sean's style with FILTER habits: relative time, slang, false precision, slogan ending. Numbers must survive untouched."
+  },
+  "08-newsletter-intro": {
+    "mode": "essay",
+    "brand": "capital-control",
+    "about": "AI-written newsletter section: signposting, self-answered question, reversal, colon reveal, CTA"
+  },
+  "09-tweet-reversals": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written tweet built from X-not-Y reversals in several forms"
+  },
+  "10-political-take": {
+    "mode": "short-post",
+    "brand": "capital-control",
+    "about": "AI-written crypto post mixing a real regulation with election and voting commentary, a price call and a CTA. Politics must go; what the GENIUS Act does must stay."
+  },
+  "11-aloha-essay": {
+    "mode": "essay",
+    "brand": "living-aloha",
+    "about": "AI-written stance essay with a first-person beach story, Hawaiian culture explained, label subheadings, a self-answered question, a slogan and a CTA"
+  }
+}

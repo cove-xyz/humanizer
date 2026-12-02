@@ -1,0 +1,1 @@
+Money should be able to act on rules it carries with it. People chasing yield would do better building payment rails. Crypto matters because it can make people financially free, and the industry needs to ship more.
